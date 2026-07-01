@@ -62,12 +62,19 @@ El servicio 'Spooler' se ha iniciado correctamente
 
 🛠️ Comandos utilizados
 Función	Comando CMD	Descripción
+<br><br>
 Listar todos los servicios	sc query	Muestra todos los servicios del sistema.
+<br><br>
 Listar servicios activos	sc query | findstr "RUNNING"	Filtra servicios en ejecución.
+<br><br>
 Listar servicios detenidos	sc query | findstr "STOPPED"	Filtra servicios detenidos.
+<br><br>
 Iniciar servicio	net start <nombre>	Inicia un servicio específico.
+<br><br>
 Detener servicio	net stop <nombre>	Detiene un servicio específico.
+<br><br>
 Reiniciar servicio	net stop + net start	Reinicia un servicio.
+<br><br>
 Buscar servicio	sc query | findstr /i <nombre>	Busca servicios por nombre.
 <br><br>
 👤 Autor
